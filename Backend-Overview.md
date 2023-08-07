@@ -21,8 +21,8 @@ The Service layer focuses on the application's logic, while the DAO layer takes 
 ## API Endpoints
 The backend exposes the following API endpoints to interact with the mobile application:
 
-POST /books: Creates a new book record.
-GET /books/:id: Retrieves the details of a specific book.
-GET /books: Retrieves a list of all available books.
-PUT /books/:id: Updates an existing book record.
-DELETE /books/:id: Deletes a book record.
+* POST /books : Creates a new book record.
+* GET /books/{id} Retrieves the details of a specific book.
+* GET /books Retrieves a list of all available books.
+* PUT /books/{id} Updates an existing book record.
+* DELETE /books/{id} Deletes a book record.
